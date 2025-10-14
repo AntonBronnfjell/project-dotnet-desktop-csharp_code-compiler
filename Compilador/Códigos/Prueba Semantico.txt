@@ -1,0 +1,26 @@
+int a;
+decimal b;
+int c;
+
+string Palabras;
+void Main
+{
+a = 5;
+b =  9.0 - b;
+
+Palabras = 'IT WORKS';
+if(a <=  c)
+{
+call Imprime;
+}
+while (a != 0)
+{
+a = a - 1;
+write '12345';
+}
+}
+
+void Imprime
+{
+write Palabras;
+}

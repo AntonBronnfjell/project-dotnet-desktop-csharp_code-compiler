@@ -1,0 +1,14 @@
+int x;
+int y;
+int z;
+
+void Main
+{
+write 'Escribe numero para la tabla';
+read x;
+write 'Cuantas veces ';
+read y;
+z =  x * y;
+write 'Resultado';
+write  z;
+}

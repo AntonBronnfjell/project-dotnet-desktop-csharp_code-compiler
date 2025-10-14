@@ -1,0 +1,15 @@
+int PruebaOpti;
+void Main
+{
+decimal prueba;
+
+prueba = 4*6;
+
+if(prueba * 9- 5/2 == 7) 
+{
+while (prueba < 5)
+{
+prueba = prueba*8;
+}
+}
+}
